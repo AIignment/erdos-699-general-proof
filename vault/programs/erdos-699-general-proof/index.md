@@ -7,6 +7,7 @@ category: "Mathematics"
 discipline: "Mathematics"
 status: "live"
 url: "https://agi.alignment.id/p/erdos-699-general-proof/"
+repo: "https://github.com/AIignment/erdos-699-general-proof"
 tags:
   - agihome/program
   - agihome/discipline/formal
