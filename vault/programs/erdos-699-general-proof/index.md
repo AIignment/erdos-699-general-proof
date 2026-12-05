@@ -1,0 +1,42 @@
+---
+id: "prog:erdos-699-general-proof"
+type: program
+slug: "erdos-699-general-proof"
+title: "Erdős 699: one general proof"
+category: "Mathematics"
+discipline: "Mathematics"
+status: "live"
+url: "https://agi.alignment.id/p/erdos-699-general-proof/"
+tags:
+  - agihome/program
+  - agihome/discipline/formal
+  - agihome/status/live
+---
+
+# Erdős 699: one general proof
+
+Sector: [[disciplines/formal|Mathematics]] · [Open on AGI@home](https://agi.alignment.id/p/erdos-699-general-proof/)
+
+Prove Erdős Problem 699 with one uniform argument: every bad triple forces C(n,i)'s large-prime part to divide C(j,i) and C(n−j,i). The steps map the literature, prove that framework, isolate the almost-smooth residue and attack it with effective tools.
+
+> Steps are accepted only with complete proofs or reproducible computations. Ineffective or conditional arguments (Siegel, subspace theorem, abc) are recorded as such and do not close a step that asks for an effective result.
+
+## Steps
+
+- [[programs/erdos-699-general-proof/e699-lit-vdr|Verify van Doorn–Rocca's general reduction for Erdős 699]] `open` · w60
+- [[programs/erdos-699-general-proof/e699-frame-v|Prove the uniform divisibility framework for all i]] `open` · w50
+- [[programs/erdos-699-general-proof/e699-frame-threshold|Find the smooth-defect threshold that kills every j uniformly]] `open` · w60
+- [[programs/erdos-699-general-proof/e699-frame-residue|Characterise the residue: almost-smooth blocks of consecutive integers]] `open` · w60
+- [[programs/erdos-699-general-proof/e699-lit-effective|Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé]] `open` · w40
+- [[programs/erdos-699-general-proof/e699-lit-gcd|Survey effective gcd-of-polynomial-values results]] `open` · w40
+- [[programs/erdos-699-general-proof/e699-route-stormer|Try to reduce the residue to Størmer–Lehmer (effective)]] `open` · w70
+- [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]] `open` · w70
+- [[programs/erdos-699-general-proof/e699-route-pade|Try hypergeometric Padé bounds on the residue S-unit equations]] `open` · w50
+- [[programs/erdos-699-general-proof/e699-i3-gap|Close the last i = 3 case: one cyclotomic factor split across j, j−1, j−2]] `open` · w100
+- [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]] `open` · w90
+- [[programs/erdos-699-general-proof/e699-lit-known|Map what is already proved for Erdős 699]] `open` · w30
+- [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]] `open` · w120
+
+<!-- agihome:end -->
+
+## Notes
