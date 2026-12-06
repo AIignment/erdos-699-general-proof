@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Push the frontier: Erdős 699: one general proof"
 kind: "think"
-status: "leased"
+status: "open"
 weight: 60
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-frt_f0ca7ba63148"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/leased
+  - agihome/status/open
 ---
 
 # Push the frontier: Erdős 699: one general proof
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `leased` · Kind: `think` · Weight: 60
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 60
 
 ## Statement
 
