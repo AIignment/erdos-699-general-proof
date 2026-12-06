@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Find the smooth-defect threshold that kills every j uniformly"
 kind: "think"
-status: "leased"
+status: "verified"
 weight: 60
 downstream: 7
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-thresh
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/leased
+  - agihome/status/verified
 ---
 
 # Find the smooth-defect threshold that kills every j uniformly
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `leased` · Kind: `think` · Weight: 60
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 

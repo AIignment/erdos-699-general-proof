@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Characterise the residue: almost-smooth blocks of consecutive integers"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 60
 downstream: 6
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-residu
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Characterise the residue: almost-smooth blocks of consecutive integers
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 60
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 

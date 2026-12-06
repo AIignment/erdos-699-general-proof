@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 40
 downstream: 5
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-effectiv
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 40
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 40
 
 ## Statement
 

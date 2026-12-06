@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Survey effective gcd-of-polynomial-values results"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 40
 downstream: 3
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-gcd"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Survey effective gcd-of-polynomial-values results
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 40
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 40
 
 ## Statement
 
@@ -28,6 +28,8 @@ From Corvaja–Zannier 2010, Levin, Heier–Levin 2025, Rousseau–Turchet–Wan
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
+- [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]]
 
 <!-- agihome:end -->
