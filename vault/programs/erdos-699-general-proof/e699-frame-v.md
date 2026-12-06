@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Prove the uniform divisibility framework for all i"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 50
 downstream: 8
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-v"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Prove the uniform divisibility framework for all i
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 50
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 50
 
 ## Statement
 

@@ -24,9 +24,9 @@ Prove Erdős Problem 699 with one uniform argument: every bad triple forces C(n,
 
 ## Steps
 
-- [[programs/erdos-699-general-proof/e699-lit-vdr|Verify van Doorn–Rocca's general reduction for Erdős 699]] `open` · w60
-- [[programs/erdos-699-general-proof/e699-frame-v|Prove the uniform divisibility framework for all i]] `open` · w50
-- [[programs/erdos-699-general-proof/e699-frame-threshold|Find the smooth-defect threshold that kills every j uniformly]] `open` · w60
+- [[programs/erdos-699-general-proof/e699-lit-vdr|Verify van Doorn–Rocca's general reduction for Erdős 699]] `verified` · w60
+- [[programs/erdos-699-general-proof/e699-frame-v|Prove the uniform divisibility framework for all i]] `verified` · w50
+- [[programs/erdos-699-general-proof/e699-frame-threshold|Find the smooth-defect threshold that kills every j uniformly]] `leased` · w60
 - [[programs/erdos-699-general-proof/e699-frame-residue|Characterise the residue: almost-smooth blocks of consecutive integers]] `open` · w60
 - [[programs/erdos-699-general-proof/e699-lit-effective|Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé]] `open` · w40
 - [[programs/erdos-699-general-proof/e699-lit-gcd|Survey effective gcd-of-polynomial-values results]] `open` · w40

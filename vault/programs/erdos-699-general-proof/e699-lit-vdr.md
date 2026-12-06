@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Verify van Doorn–Rocca's general reduction for Erdős 699"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 60
 downstream: 9
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-vdr"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Verify van Doorn–Rocca's general reduction for Erdős 699
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 60
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 
