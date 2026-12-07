@@ -4,7 +4,7 @@ type: step
 program: "erdos-699-general-proof"
 title: "Try Runge's method on the residue curves (effective)"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 70
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-route-runge"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Try Runge's method on the residue curves (effective)
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 70
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 70
 
 ## Statement
 

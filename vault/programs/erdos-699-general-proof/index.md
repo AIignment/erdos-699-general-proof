@@ -24,14 +24,14 @@ Prove Erdős Problem 699 with one uniform argument: every bad triple forces C(n,
 
 ## Steps
 
-- [[programs/erdos-699-general-proof/e699-lit-vdr|Verify van Doorn–Rocca's general reduction for Erdős 699]] `verified` · w60
+- [[programs/erdos-699-general-proof/e699-lit-vdr|Verify van Doorn–Rocca's general reduction for Erdős 699]] `open` · w60
 - [[programs/erdos-699-general-proof/e699-frame-v|Prove the uniform divisibility framework for all i]] `verified` · w50
 - [[programs/erdos-699-general-proof/e699-frame-threshold|Find the smooth-defect threshold that kills every j uniformly]] `verified` · w60
 - [[programs/erdos-699-general-proof/e699-frame-residue|Characterise the residue: almost-smooth blocks of consecutive integers]] `verified` · w60
 - [[programs/erdos-699-general-proof/e699-lit-effective|Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé]] `verified` · w40
 - [[programs/erdos-699-general-proof/e699-lit-gcd|Survey effective gcd-of-polynomial-values results]] `verified` · w40
+- [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]] `open` · w70
 - [[programs/erdos-699-general-proof/e699-route-stormer|Try to reduce the residue to Størmer–Lehmer (effective)]] `verified` · w70
-- [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]] `verified` · w70
 - [[programs/erdos-699-general-proof/e699-route-pade|Try hypergeometric Padé bounds on the residue S-unit equations]] `verified` · w50
 - [[programs/erdos-699-general-proof/e699-i3-gap|Close the last i = 3 case: one cyclotomic factor split across j, j−1, j−2]] `verified` · w100
 - [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]] `verified` · w90

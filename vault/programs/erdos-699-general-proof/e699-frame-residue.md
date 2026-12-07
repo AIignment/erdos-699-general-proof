@@ -32,8 +32,8 @@ Show that every bad triple not killed by e699-frame-threshold comes from a block
 
 ### Unlocks
 
-- [[programs/erdos-699-general-proof/e699-route-stormer|Try to reduce the residue to Størmer–Lehmer (effective)]]
 - [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]]
+- [[programs/erdos-699-general-proof/e699-route-stormer|Try to reduce the residue to Størmer–Lehmer (effective)]]
 - [[programs/erdos-699-general-proof/e699-route-pade|Try hypergeometric Padé bounds on the residue S-unit equations]]
 - [[programs/erdos-699-general-proof/e699-i3-gap|Close the last i = 3 case: one cyclotomic factor split across j, j−1, j−2]]
 
