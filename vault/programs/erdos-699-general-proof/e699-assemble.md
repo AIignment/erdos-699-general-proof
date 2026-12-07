@@ -6,7 +6,7 @@ title: "Assemble the complete proof of Erdős 699"
 kind: "think"
 status: "verified"
 weight: 120
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-assemble"

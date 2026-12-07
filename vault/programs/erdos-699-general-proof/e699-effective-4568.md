@@ -6,7 +6,7 @@ title: "Make i = 4, 5, 6, 8 effective"
 kind: "think"
 status: "verified"
 weight: 90
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-effective-4568"

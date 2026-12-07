@@ -6,7 +6,7 @@ title: "Map what is already proved for Erdős 699"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-known"

@@ -6,7 +6,7 @@ title: "Collect effective tools: Størmer–Lehmer, Runge, hypergeometric Padé"
 kind: "think"
 status: "verified"
 weight: 40
-downstream: 5
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-effective"

@@ -6,7 +6,7 @@ title: "Close the last i = 3 case: one cyclotomic factor split across j, j−1, 
 kind: "think"
 status: "verified"
 weight: 100
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-i3-gap"

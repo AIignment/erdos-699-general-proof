@@ -6,7 +6,7 @@ title: "Try hypergeometric Padé bounds on the residue S-unit equations"
 kind: "think"
 status: "verified"
 weight: 50
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-route-pade"

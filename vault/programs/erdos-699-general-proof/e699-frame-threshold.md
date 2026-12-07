@@ -6,7 +6,7 @@ title: "Find the smooth-defect threshold that kills every j uniformly"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 7
+downstream: 9
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-threshold"

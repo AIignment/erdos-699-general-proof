@@ -6,7 +6,7 @@ title: "Survey effective gcd-of-polynomial-values results"
 kind: "think"
 status: "verified"
 weight: 40
-downstream: 3
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-gcd"

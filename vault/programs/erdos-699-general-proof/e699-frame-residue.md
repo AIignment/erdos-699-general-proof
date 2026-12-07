@@ -6,7 +6,7 @@ title: "Characterise the residue: almost-smooth blocks of consecutive integers"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 6
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-residue"

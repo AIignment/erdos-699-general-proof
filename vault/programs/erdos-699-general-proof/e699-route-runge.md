@@ -6,7 +6,7 @@ title: "Try Runge's method on the residue curves (effective)"
 kind: "think"
 status: "open"
 weight: 70
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-route-runge"

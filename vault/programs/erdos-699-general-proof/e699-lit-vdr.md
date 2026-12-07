@@ -6,7 +6,7 @@ title: "Verify van Doorn–Rocca's general reduction for Erdős 699"
 kind: "think"
 status: "open"
 weight: 60
-downstream: 9
+downstream: 11
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-vdr"

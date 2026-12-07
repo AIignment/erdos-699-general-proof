@@ -6,7 +6,7 @@ title: "Prove the uniform divisibility framework for all i"
 kind: "think"
 status: "verified"
 weight: 50
-downstream: 8
+downstream: 10
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-frame-v"
