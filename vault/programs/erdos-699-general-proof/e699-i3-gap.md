@@ -6,7 +6,7 @@ title: "Close the last i = 3 case: one cyclotomic factor split across j, j−1, 
 kind: "think"
 status: "verified"
 weight: 100
-downstream: 3
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-i3-gap"
@@ -32,9 +32,9 @@ For n = 2^a, it is proved that a counterexample cannot keep the large cyclotomic
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]]
 - [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
-- [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]]
 
 <!-- agihome:end -->
 

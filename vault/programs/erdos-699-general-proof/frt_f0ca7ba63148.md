@@ -4,21 +4,21 @@ type: step
 program: "erdos-699-general-proof"
 title: "Push the frontier: Erdős 699: one general proof"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 60
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-frt_f0ca7ba63148"
 tags:
   - agihome/step
   - agihome/program/erdos-699-general-proof
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Push the frontier: Erdős 699: one general proof
 
-Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `open` · Kind: `think` · Weight: 60
+Program: [[programs/erdos-699-general-proof/index|Erdős 699: one general proof]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 
@@ -36,6 +36,10 @@ Prove Erdős Problem 699 with one uniform argument: every bad triple forces C(n,
 - [[programs/erdos-699-general-proof/e699-route-pade|Try hypergeometric Padé bounds on the residue S-unit equations]]
 - [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]]
 - [[programs/erdos-699-general-proof/e699-route-stormer|Try to reduce the residue to Størmer–Lehmer (effective)]]
+
+### Unlocks
+
+- [[programs/erdos-699-general-proof/task_8f5a88f83b8e0404|Classify two-prime-power final rows for the centered i=3 residue]]
 
 <!-- agihome:end -->
 

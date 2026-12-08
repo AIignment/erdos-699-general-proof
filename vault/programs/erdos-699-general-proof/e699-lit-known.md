@@ -6,7 +6,7 @@ title: "Map what is already proved for Erdős 699"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 3
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-known"
@@ -28,9 +28,9 @@ Produce one table of every proved case with its source: i = 1, 2 (van Doorn–Ro
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]]
 - [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
-- [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]]
 
 <!-- agihome:end -->
 

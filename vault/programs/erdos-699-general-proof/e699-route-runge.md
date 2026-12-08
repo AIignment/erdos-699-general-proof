@@ -6,7 +6,7 @@ title: "Try Runge's method on the residue curves (effective)"
 kind: "think"
 status: "verified"
 weight: 70
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-route-runge"
@@ -34,9 +34,9 @@ For the curves or surfaces that carry the residue conditions, check Runge's cond
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]]
 - [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
-- [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]]
 
 <!-- agihome:end -->
 

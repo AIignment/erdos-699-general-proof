@@ -6,7 +6,7 @@ title: "Try hypergeometric Padé bounds on the residue S-unit equations"
 kind: "think"
 status: "verified"
 weight: 50
-downstream: 4
+downstream: 6
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-route-pade"
@@ -33,9 +33,9 @@ Apply Bennett–Filaseta–Trifonov / Bauer–Bennett explicitly to the S-unit e
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]]
 - [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
-- [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]]
 
 <!-- agihome:end -->
 

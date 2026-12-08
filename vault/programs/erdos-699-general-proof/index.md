@@ -37,8 +37,10 @@ Prove Erdős Problem 699 with one uniform argument: every bad triple forces C(n,
 - [[programs/erdos-699-general-proof/e699-effective-4568|Make i = 4, 5, 6, 8 effective]] `verified` · w90
 - [[programs/erdos-699-general-proof/e699-lit-known|Map what is already proved for Erdős 699]] `verified` · w30
 - [[programs/erdos-699-general-proof/e699-assemble|Assemble the complete proof of Erdős 699]] `verified` · w120
-- [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]] `open` · w60
-- [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]] `open` · w60
+- [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]] `verified` · w60
+- [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]] `verified` · w60
+- [[programs/erdos-699-general-proof/task_2a370bc3bb476be3|Analyze two-prime-power middle rows using the centered residue test]] `verified` · w10
+- [[programs/erdos-699-general-proof/task_8f5a88f83b8e0404|Classify two-prime-power final rows for the centered i=3 residue]] `verified` · w10
 
 <!-- agihome:end -->
 

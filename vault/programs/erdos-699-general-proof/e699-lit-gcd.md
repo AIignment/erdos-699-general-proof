@@ -6,7 +6,7 @@ title: "Survey effective gcd-of-polynomial-values results"
 kind: "think"
 status: "verified"
 weight: 40
-downstream: 5
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-699-general-proof/#step-e699-lit-gcd"
@@ -28,9 +28,9 @@ From Corvaja–Zannier 2010, Levin, Heier–Levin 2025, Rousseau–Turchet–Wan
 
 ### Unlocks
 
+- [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]]
 - [[programs/erdos-699-general-proof/frt_f0ca7ba63148|Push the frontier: Erdős 699: one general proof]]
 - [[programs/erdos-699-general-proof/frt_5f79ff2d272c|Push the frontier: Erdős 699: one general proof]]
-- [[programs/erdos-699-general-proof/e699-route-runge|Try Runge's method on the residue curves (effective)]]
 
 <!-- agihome:end -->
 
